@@ -1,7 +1,8 @@
 # Rapid BTC Call Sprint
 
-[![make.fun](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/competitions/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![reward](https://make.fun/reward/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/competitions/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/jempola/rapid-btc-call-sprint/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/jempola/rapid-btc-call-sprint/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
 
 A [make.fun](https://make.fun) bounty entry by **[@quiet-owl-11](https://make.fun/@quiet-owl-11)** for
 **Rapid BTC Call Sprint** (`u-anii-rapid-btc-call-sprint-5befcdb8`, $2, free to enter).
